@@ -1,0 +1,8 @@
+diff --git a/src/SearchPage.tsx b/src/SearchPage.tsx
+--- a/src/SearchPage.tsx
++++ b/src/SearchPage.tsx
+@@ -22,3 +22,4 @@
+   function saveCurrentSearch() {
+     window.sessionStorage.setItem("saved-search", JSON.stringify({ radius }));
++    setRadius(DEFAULT_RADIUS);
+   }

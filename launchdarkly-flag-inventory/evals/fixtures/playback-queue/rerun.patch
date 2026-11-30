@@ -1,0 +1,20 @@
+diff --git a/src/QueueControls.tsx b/src/QueueControls.tsx
+--- a/src/QueueControls.tsx
++++ b/src/QueueControls.tsx
+@@ -5,5 +5,4 @@
+     <section aria-label="Playback queue">
+       <AutoplayBadge />
+-      <AutoplayTip />
+       <LoopBadge />
+     </section>
+@@ -13,9 +12,4 @@
+ function AutoplayBadge() {
+   const enabled = useBoolVariation("queue-autoplay", false);
+-  return enabled ? <span>Autoplay ready</span> : null;
+-}
+-
+-function AutoplayTip() {
+-  const enabled = useBoolVariation("queue-autoplay", false);
+-  return enabled ? <p>Tracks start automatically.</p> : null;
++  return enabled ? <span>Next track plays automatically</span> : null;
+ }

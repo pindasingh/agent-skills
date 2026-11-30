@@ -1,0 +1,17 @@
+diff --git a/web/src/TrailLegend.tsx b/web/src/TrailLegend.tsx
+--- a/web/src/TrailLegend.tsx
++++ b/web/src/TrailLegend.tsx
+@@ -3,4 +3,5 @@
+ function useTrailMapDetail() {
++  // Read the selected map detail.
+   const { trailMapDetail } = useFlags();
+   return trailMapDetail;
+ }
+diff --git a/service/src/flags.ts b/service/src/flags.ts
+--- a/service/src/flags.ts
++++ b/service/src/flags.ts
+@@ -5,3 +5,3 @@
+ export function readMapDetail(client: LDClient, context: LDContext, account: { paid: boolean }) {
+-  return client.variation(MAP_DETAIL_KEY, context, "basic");
++  return account.paid ? client.variation(MAP_DETAIL_KEY, context, "basic") : "basic";
+ }
