@@ -1,4 +1,4 @@
-# Private inventory formats
+# Inventory formats
 
 Use UTF-8 TSV. Use one physical line per record. Within a cell, escape backslashes first (`\\`), then literal tabs (`\t`), carriage returns (`\r`), and newlines (`\n`). A blank flag key in the code inventory means the lookup could not be attributed. Store Git commit IDs in full; examples abbreviate them for readability.
 
