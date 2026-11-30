@@ -1,10 +1,10 @@
 # LaunchDarkly flag inventory evals
 
-These fixtures are fictional. For cases 1–3, copy `fixtures/trail-guide/web` and `fixtures/trail-guide/service` into a scratch workspace, initialize each copy as its own Git repository, and commit its initial source. Use `web` and `service` as the repository labels. Store all outputs in a separate scratch directory outside the skill checkout.
+For cases 1–3, copy `fixtures/trail-guide/web` and `fixtures/trail-guide/service` into a scratch workspace, initialize each copy as its own Git repository, and commit its initial source. Use `web` and `service` as the repository labels. Store all outputs in a separate scratch directory outside the skill checkout.
 
 For every case, check the report order: **one scope line → flag status grid → findings**. The grid has one column per exact flag key with parents before children; keep rationale and code evidence in Findings. The expected-result tables below are grading references.
 
-For cases 3–9, the synthetic SDK client is bound to the supplied project's environment for the requested cases. Include that mapping in the prompt whenever comparing code with targeting. Case 10 supplies a different mapping setup.
+For cases 3–9, the fixture's SDK client is bound to the supplied project's environment for the requested cases. Include that mapping in the prompt whenever comparing code with targeting. Case 10 supplies a different mapping setup.
 
 ## 1. Find monitored uses and filter tests
 

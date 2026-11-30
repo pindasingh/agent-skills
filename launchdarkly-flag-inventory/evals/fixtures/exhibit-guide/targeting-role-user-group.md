@@ -1,6 +1,6 @@
 # Exhibit guide targeting: role, user, and group
 
-Fictional production snapshot, 2026-04-04. Project: `exhibit-guide`.
+Production snapshot, 2026-04-04. Project: `exhibit-guide`.
 All conditions refer to the same `user` context. `role` and `group` are
 custom attributes, and `key` is the individual visitor's key.
 

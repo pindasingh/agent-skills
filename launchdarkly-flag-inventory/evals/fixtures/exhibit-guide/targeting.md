@@ -1,6 +1,6 @@
 # Exhibit guide targeting
 
-Fictional production snapshot, 2026-04-03. Project: `exhibit-guide`.
+Production snapshot, 2026-04-03. Project: `exhibit-guide`.
 
 ## `exhibit-guide-panel`
 

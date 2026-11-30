@@ -1,6 +1,6 @@
 # Playback queue: initial snapshot
 
-Fictional complete snapshot, 2026-04-10. Project: `playback`.
+Complete snapshot, 2026-04-10. Project: `playback`.
 
 For every block below: targeting is on, the off variation and default are
 `false`, and there are no prerequisites. The listed customizations are exhaustive.

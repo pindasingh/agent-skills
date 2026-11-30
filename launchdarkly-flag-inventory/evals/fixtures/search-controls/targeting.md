@@ -1,6 +1,6 @@
 # Search Controls production targeting
 
-Fictional production snapshot, 2026-04-06. Project: `search-controls`.
+Production snapshot, 2026-04-06. Project: `search-controls`.
 The React SDK is initialized and all five flags are available. Each uses
 the `user` context. All flags have targeting on, a default rule of `true`,
 an off variation of `false`, and no prerequisites or custom rules.

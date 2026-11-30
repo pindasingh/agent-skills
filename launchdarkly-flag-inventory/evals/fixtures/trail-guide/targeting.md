@@ -1,6 +1,6 @@
 # Trail guide targeting
 
-Fictional snapshot, 2026-04-03. Project `trail-guide`, flag `trail-map-detail`.
+Snapshot, 2026-04-03. Project `trail-guide`, flag `trail-map-detail`.
 The two string variations are `basic` and `terrain`.
 
 ## Environment: production

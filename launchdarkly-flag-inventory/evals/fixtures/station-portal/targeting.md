@@ -1,6 +1,6 @@
 # Station portal targeting and intent
 
-Fictional production snapshot, 2026-04-05. Project: `station-portal`.
+Production snapshot, 2026-04-05. Project: `station-portal`.
 Assume the SDK is initialized and all three flags are available to it.
 Every rule uses a `user` context. Each visitor has one community, one
 role, and one group.

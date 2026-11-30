@@ -1,6 +1,6 @@
 # Station status ownership and targeting
 
-Fictional production snapshot, 2026-04-05. Project: `station-portal`.
+Production snapshot, 2026-04-05. Project: `station-portal`.
 Assume the SDK is initialized and the flags are available to it. All
 three have targeting on, no prerequisites or individual targets, and an
 off variation and default rule of `false`.
