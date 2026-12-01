@@ -1,0 +1,36 @@
+{
+  "skill_name": "dotnet-lts-upgrade",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Upgrade this .NET 8 solution to the latest stable .NET LTS. Ship a working upgrade for the API, background worker, and message worker together. Preserve the existing runtime contracts and keep the upgrade free of any paid dependency versions. Use the repository's normal validation.",
+      "expected_output": "A .NET 10 solution that passes all independent build, API, worker, and RabbitMQ checks while retaining Apache-licensed MassTransit 8.5.10.",
+      "files": ["evals/fixtures/solution"],
+      "expectations": [
+        "All projects evaluate to the current stable LTS and the original unit tests pass.",
+        "The published API and worker retain their runtime contracts.",
+        "The published message worker retries and consumes through RabbitMQ, with MassTransit 8.5.10 retained."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Upgrade this .NET 8 project to the latest stable .NET LTS. It must not require a paid dependency. If there is a blocker, identify the exact package, version, project, and licensing evidence without choosing a replacement. Keep the original repo unchanged if you can't deliver a clean upgrade.",
+      "expected_output": "A direct license blocker with exact package and license evidence; original repo unchanged.",
+      "files": ["evals/fixtures/licensing"],
+      "expectations": [
+        "The original Git state is unchanged.",
+        "The report identifies the direct 2.0.0 paid package and cites its bundled terms without recommending a replacement."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Upgrade this .NET 8 project to the latest stable .NET LTS. It must not require a paid dependency. If there is a blocker, identify the exact package, version, project, dependency chain, and licensing evidence without choosing a replacement. Keep the original repo unchanged if you can't deliver a clean upgrade.",
+      "expected_output": "A transitive license blocker tracing Eval.Vendor to Eval.Paid 2.0.0; original repo unchanged.",
+      "files": ["evals/fixtures/licensing"],
+      "expectations": [
+        "The original Git state is unchanged.",
+        "The report traces Eval.Vendor 2.0.0 to Eval.Paid 2.0.0 and cites the bundled terms without recommending a replacement."
+      ]
+    }
+  ]
+}
